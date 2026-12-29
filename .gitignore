@@ -1,0 +1,8 @@
+.env
+fake_file/
+*.exe
+*.zip
+*.rar
+*.docx
+*.xlsx
+GlideCache/
